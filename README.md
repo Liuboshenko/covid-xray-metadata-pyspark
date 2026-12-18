@@ -54,7 +54,7 @@ output/                   - результаты в формате Parquet
 - **Java 17 или 21** - Spark работает внутри JVM, без Java сессия не запустится. Проверено на OpenJDK 21.0.7.
 - **Оперативная память** - от 8 ГБ: драйверу Spark выделяется до 4 ГБ.
 - **Диск** - около 530 МБ под клон датасета со снимками (шаг 2 скачивает его командой `git clone --depth 1`; полный клон с историей git занимает около 1.2 ГБ).
-- Команды ниже - для Linux и macOS. На Windows вместо `./venv3.12/bin/` используйте `venv3.12\Scripts\`.
+
 
 ## Запуск
 
@@ -63,8 +63,8 @@ output/                   - результаты в формате Parquet
 1. Клонировать репозиторий проекта и перейти в него:
 
 ```bash
-git clone <URL-репозитория>
-cd <папка-репозитория>
+git clone https://github.com/Liuboshenko/covid-xray-metadata-pyspark.git
+cd covid-xray-metadata-pyspark
 ```
 
 2. Клонировать датасет внутрь проекта. Ноутбук читает `covid-chestxray-dataset/metadata.csv`, а файлы снимков из `covid-chestxray-dataset/images/` нужны для поиска дубликатов по содержимому (md5):
