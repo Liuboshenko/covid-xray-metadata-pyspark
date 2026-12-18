@@ -1,0 +1,19 @@
+# Итоговый проект "Инфраструктура Big Data" (НИЯУ МИФИ) - зависимости
+# Python 3.12. Версии зафиксированы - именно с ними ноутбук проверен целиком.
+# Кроме пакетов нужна Java (Spark работает внутри JVM). Проверено на OpenJDK 21.0.7.
+
+# Spark: DataFrame API, Spark SQL, UDF, Parquet. Сам Spark входит в пакет, отдельно не скачиваем
+pyspark==3.5.3
+# pyspark 3.5 импортирует distutils в toPandas, а в Python 3.12 его убрали - замену дает setuptools
+setuptools==84.2.1
+
+# Обработка результатов и графики (toPandas -> matplotlib / seaborn)
+# pyspark 3.5.3 вышел раньше pandas 3.x и с ней не проверялся - держим проверенную ветку 2.x
+pandas==2.3.3
+numpy==2.5.5
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Jupyter: ноутбук и ядро из этого окружения
+jupyter==1.1.1
+ipykernel==7.4.0
